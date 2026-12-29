@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel = "stylesheet" href = "style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+</head>
+<body>
+    <div class="header">
+        <i id ="tick-icon" class="fa-solid fa-check"></i>
+        <div class="header-text">
+            <h1>Task<span>Flow</span></h1>
+            <p>Plan Organise Achieve</p>
+        </div>
+        <i id= "theme-btn" class="fa-solid fa-moon"></i>
+    </div>   
+
+    <div class="task-update">
+        <div id="num-of-total">
+            <i class="fa-solid fa-list-check"></i>
+            <div class="display-num">
+                <h3>Total Task</h3>
+                <p>0</p>
+            </div>
+        </div>
+        <div id="num-of-pending">
+            <i class="fa-regular fa-clock"></i>
+            <div class="display-num">
+                <h3>Pending</h3>
+                <p>0</p>
+            </div>
+        </div>
+        <div id="num-of-completed">
+            <i class="fa-regular fa-circle-check"></i>
+            <div class="display-num">
+                <h3>Completed</h3>
+                <p>0</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="add-task">
+        <h3>Add a New Task</h3>
+        <div class="input-bar">   
+            <input class ="task-input" type= "text" placeholder="What do you need to do">
+            <select id="select-priority">
+                <option value="">--select--</option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+            <button class ="add-task-btn">Add Task</button>
+        </div>
+    </div>
+
+    <div class="filter">
+        <button id = "all">ALL</button>
+        <button id = "pending">
+            <i class="fa-regular fa-clock"></i>            
+            PENDING</button>
+        <button id = "completed">
+            <i class="fa-regular fa-circle-check"></i>
+            COMPLETED</button>
+        <button id = "clear-completed">
+            <i class="fa-solid fa-trash-can"></i>
+            CLEAR COMPLETED
+        </button>
+    </div>
+
+    <div class="added-task-space">
+        
+    </div>
+
+    <script src = "script.js"></script>
+</body>
+</html>
